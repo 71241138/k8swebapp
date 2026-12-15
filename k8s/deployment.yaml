@@ -1,1 +1,3 @@
-
+REPO_URL=https://github.com/71241138/k8swebapp.git
+DOCKER_IMAGE=valennky/taskmanager-app:latest
+EMAIL=valentino.kevin@ti.ukdw.ac.id
