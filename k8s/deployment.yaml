@@ -1,3 +1,19 @@
-REPO_URL=https://github.com/71241138/k8swebapp.git
-DOCKER_IMAGE=valennky/taskmanager-app:latest
-EMAIL=valentino.kevin@ti.ukdw.ac.id
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: webapp
+spec:
+  replicas: 2
+  selector:
+    matchLabels:
+      app: webapp
+  template:
+    metadata:
+      labels:
+        app: webapp
+    spec:
+      containers:
+        - name: webapp
+          image: __IMAGE__
+          ports:
+            - containerPort: 3000
